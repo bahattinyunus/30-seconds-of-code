@@ -2,6 +2,9 @@
 
 # 30 seconds of code
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > Coding articles to level up your development skills
 
 * Visit [the website](https://30secondsofcode.org) to view all articles.
